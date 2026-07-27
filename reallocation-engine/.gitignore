@@ -1,0 +1,11 @@
+# --- Ethics gate (Ch. 16): NEVER commit a real, personal job search ---
+data/ats/
+data/private/
+*_private.csv
+applications.md
+pipeline.md
+# standard
+__pycache__/
+*.pyc
+.env
+.venv/

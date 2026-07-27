@@ -1,0 +1,218 @@
+
+Reallocation Engine — 21 roles  (gate_mode=multiplier)
+==============================================================================
+
+CHEWY INC
+  -> APPLY    composite=0.467  90% CI[0.42, 0.51]  confidence=99%
+     sponsorship     0.9  [record       ] vote w=0.35
+     fit            0.78  [model-judgment] vote w=0.3
+     role_quality    0.7  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     · Composite 0.47 clears the apply threshold 0.4; sponsorship and timeline are both healthy.
+
+AMERICOLD LOGISTICS LLC
+  -> APPLY    composite=0.465  90% CI[0.42, 0.51]  confidence=99%
+     sponsorship    0.86  [record       ] vote w=0.35
+     fit            0.82  [model-judgment] vote w=0.3
+     role_quality    0.7  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     · Composite 0.46 clears the apply threshold 0.4; sponsorship and timeline are both healthy.
+
+CUMMINS INC
+  -> APPLY    composite=0.487  90% CI[0.43, 0.54]  confidence=100%
+     sponsorship    0.86  [record       ] vote w=0.35
+     fit             0.8  [model-judgment] vote w=0.3
+     role_quality    0.7  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline        0.9  [your-input   ] GATE (multiplier)
+     · Composite 0.49 clears the apply threshold 0.4; sponsorship and timeline are both healthy.
+
+TE CONNECTIVITY CORPORATION
+  -> APPLY    composite=0.445  90% CI[0.40, 0.49]  confidence=94%
+     sponsorship    0.88  [record       ] vote w=0.35
+     fit            0.72  [model-judgment] vote w=0.3
+     role_quality    0.8  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     · Composite 0.45 clears the apply threshold 0.4; sponsorship and timeline are both healthy.
+
+QUALCOMM TECHNOLOGIES INC
+  -> APPLY    composite=0.412  90% CI[0.36, 0.46]  confidence=65%
+     sponsorship    0.87  [record       ] vote w=0.35
+     fit             0.7  [model-judgment] vote w=0.3
+     role_quality   0.55  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline        0.8  [your-input   ] GATE (multiplier)
+     · Composite 0.41 clears the apply threshold 0.4; sponsorship and timeline are both healthy.
+
+ARCHER DANIELS MIDLAND COMPANY
+  -> CONSIDER composite=0.360  90% CI[0.31, 0.40]  confidence=92%
+     sponsorship     0.6  [record       ] vote w=0.35
+     fit             0.8  [model-judgment] vote w=0.3
+     role_quality    0.7  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline        0.8  [your-input   ] GATE (multiplier)
+     · Composite 0.36 sits between 0.3 and 0.4.
+
+MEDLINE INDUSTRIES LP
+  -> CONSIDER composite=0.322  90% CI[0.28, 0.37]  confidence=77%
+     sponsorship     0.5  [record       ] vote w=0.35
+     fit            0.76  [model-judgment] vote w=0.3
+     role_quality    0.7  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline        0.8  [your-input   ] GATE (multiplier)
+     · Composite 0.32 sits between 0.3 and 0.4.
+
+ANALOG DEVICES INC
+  -> CONSIDER composite=0.376  90% CI[0.33, 0.42]  confidence=81%
+     sponsorship    0.68  [record       ] vote w=0.35
+     fit            0.68  [model-judgment] vote w=0.3
+     role_quality    0.8  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     · Composite 0.38 sits between 0.3 and 0.4.
+
+NXP USA INC
+  -> CONSIDER composite=0.301  90% CI[0.26, 0.34]  confidence=51%
+     sponsorship    0.58  [record       ] vote w=0.35
+     fit            0.66  [model-judgment] vote w=0.3
+     role_quality    0.8  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.75  [your-input   ] GATE (multiplier)
+     · Composite 0.30 sits between 0.3 and 0.4.
+
+META PLATFORMS INC
+  -> CONSIDER composite=0.393  90% CI[0.34, 0.44]  confidence=62%
+     sponsorship    0.85  [record       ] vote w=0.35
+     fit            0.55  [model-judgment] vote w=0.3
+     role_quality    0.9  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     · Composite 0.39 sits between 0.3 and 0.4.
+
+TESLA INC
+  -> APPLY    composite=0.403  90% CI[0.35, 0.45]  confidence=52%
+     sponsorship    0.84  [record       ] vote w=0.35
+     fit             0.6  [model-judgment] vote w=0.3
+     role_quality    0.9  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     · Composite 0.40 clears the apply threshold 0.4; sponsorship and timeline are both healthy.
+
+INTUITIVE SURGICAL OPERATIONS INC
+  -> CONSIDER composite=0.377  90% CI[0.33, 0.42]  confidence=80%
+     sponsorship     0.7  [record       ] vote w=0.35
+     fit            0.66  [model-judgment] vote w=0.3
+     role_quality    0.8  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     · Composite 0.38 sits between 0.3 and 0.4.
+
+GOOGLE LLC
+  -> SKIP     composite=0.259  90% CI[0.21, 0.31]  confidence=92%
+     sponsorship     0.4  [record       ] vote w=0.35
+     fit            0.55  [model-judgment] vote w=0.3
+     role_quality    0.9  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     · Composite 0.26 is below the skip threshold 0.3.
+
+ACCENTURE LLP
+  -> SKIP     composite=0.266  90% CI[0.22, 0.31]  confidence=90%
+     sponsorship    0.42  [record       ] vote w=0.35
+     fit            0.62  [model-judgment] vote w=0.3
+     role_quality    0.8  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline        0.8  [your-input   ] GATE (multiplier)
+     · Composite 0.27 is below the skip threshold 0.3.
+
+WHOLE FOODS MARKET SERVICES INC
+  -> SKIP     composite=0.290  90% CI[0.24, 0.34]  confidence=66%
+     sponsorship    0.42  [record       ] vote w=0.35
+     fit            0.72  [model-judgment] vote w=0.3
+     role_quality    0.8  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline        0.8  [your-input   ] GATE (multiplier)
+     · Composite 0.29 is below the skip threshold 0.3.
+
+APPLE INC
+  -> SKIP     composite=0.148  90% CI[0.14, 0.30]  confidence=95%
+     sponsorship     0.0  [unknown      ] vote w=0.35
+     fit            0.58  [model-judgment] vote w=0.3
+     role_quality   0.85  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     note: sponsorship is UNKNOWN (coverage gap) — see fairness/bias audit
+     · Composite 0.15 is below the skip threshold 0.3.
+
+WALMART INC
+  -> SKIP     composite=0.173  90% CI[0.17, 0.32]  confidence=84%
+     sponsorship     0.0  [unknown      ] vote w=0.35
+     fit            0.68  [model-judgment] vote w=0.3
+     role_quality   0.85  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     note: sponsorship is UNKNOWN (coverage gap) — see fairness/bias audit
+     · Composite 0.17 is below the skip threshold 0.3.
+
+TARGET CORPORATION
+  -> SKIP     composite=0.168  90% CI[0.16, 0.32]  confidence=87%
+     sponsorship     0.0  [unknown      ] vote w=0.35
+     fit            0.66  [model-judgment] vote w=0.3
+     role_quality   0.85  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     note: sponsorship is UNKNOWN (coverage gap) — see fairness/bias audit
+     · Composite 0.17 is below the skip threshold 0.3.
+
+NIKE INC
+  -> SKIP     composite=0.158  90% CI[0.15, 0.31]  confidence=92%
+     sponsorship     0.0  [unknown      ] vote w=0.35
+     fit            0.62  [model-judgment] vote w=0.3
+     role_quality   0.85  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline       0.85  [your-input   ] GATE (multiplier)
+     note: sponsorship is UNKNOWN (coverage gap) — see fairness/bias audit
+     · Composite 0.16 is below the skip threshold 0.3.
+
+STALE REPOST CO (ghost posting)
+  -> SKIP     composite=0.009  90% CI[0.01, 0.01]  confidence=100%
+     sponsorship    0.85  [record       ] vote w=0.35
+     fit            0.75  [model-judgment] vote w=0.3
+     role_quality    0.7  [record       ] demote-only (Ch.9)
+     liveness       0.02  [record       ] GATE (multiplier)
+     timeline        0.9  [your-input   ] GATE (multiplier)
+     · A gate (liveness or timeline) collapsed the composite.
+
+LATE-CYCLE ROLE (start past OPT window)
+  -> SKIP     composite=0.000  90% CI[0.00, 0.00]  confidence=100%
+     sponsorship    0.88  [record       ] vote w=0.35
+     fit             0.8  [model-judgment] vote w=0.3
+     role_quality   0.85  [record       ] demote-only (Ch.9)
+     liveness        1.0  [record       ] GATE (multiplier)
+     timeline        0.0  [your-input   ] GATE (multiplier)
+     · A gate (liveness or timeline) collapsed the composite.
+
+==============================================================================
+Skip rate: 43%   (below the >=50% target (Ch.15) — inspect)
+
+Gate check (a closed timeline gate must zero the composite):
+  multiplier mode: composite=0.000 -> Skip  (gate behaves as gate: True)
+  vote mode (bug): composite=0.793 -> Consider  (impossible role survives — the bug)
+
+Bias audit — sponsorship provenance
+============================================================
+  record-backed roles: 17   Unknown roles: 4
+  base-rate P(sponsorship) among record roles: 0.711
+
+  selection (not-skipped) rate, record-backed:      71%
+  selection rate, Unknown  (policy: Unknown->0):    0%
+  selection rate, Unknown  (policy: Unknown->prior):100%
+
+  demographic-parity gap (record - Unknown):
+    Unknown->0    : +71%  (the bias the default rule creates)
+    Unknown->prior: -29%  (closes the gap, at the cost of clock days)
+
+Wrote reports/scores.csv

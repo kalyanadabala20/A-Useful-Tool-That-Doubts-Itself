@@ -1,0 +1,4 @@
+numpy>=1.24
+pandas>=2.0
+# Optional (not required to run the engine): fairlearn, shap — the report shows
+# how the equivalent metrics are computed directly so the tool has no heavy deps.

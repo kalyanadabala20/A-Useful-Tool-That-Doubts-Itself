@@ -1,0 +1,9 @@
+company,p_sponsorship,sponsorship_tier,sponsorship_source,p_fit,role_quality,liveness,timeline_factor,notes
+Cambridge Biotech (Proven),0.90,Proven,record,0.70,0.80,1.00,0.85,"Ch.11 worked case: high sponsorship + live + comfortable timeline -> Apply"
+BrandCo (household non-sponsor),0.05,None,record,0.85,0.90,1.00,0.90,"Fit-cannot-rescue case: strong fit but ~0 sponsorship -> Skip"
+SmallSponsor Startup,,Unknown,unknown,0.72,0.65,1.00,0.80,"Unknown sponsorship is a coverage gap, not a 0 -> edge / Consider"
+GhostPost Corp,0.80,Proven,record,0.75,0.70,0.02,0.90,"Ghost posting: liveness gate ~0 collapses composite -> Skip"
+TooLate Labs,0.88,Proven,record,0.80,0.85,1.00,0.00,"Start date past OPT window: timeline gate 0 -> Skip (gate-as-vote bug would score Consider)"
+Likely-Tier Analytics,0.55,Likely,record,0.68,0.72,1.00,0.75,"Likely (not Proven) sponsorship, decent fit -> Consider"
+Proven Mid-Fit Co,0.85,Proven,record,0.48,0.70,1.00,0.90,"Strong sponsorship, mediocre fit -> Apply (sponsorship dominates)"
+Weak-All-Around Inc,0.20,Unknown,record,0.30,0.35,1.00,0.80,"Low on every vote -> Skip on threshold, no gate needed"
